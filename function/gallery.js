@@ -106,7 +106,7 @@ function handleButtonClick(buttonClass, imageClass, load) {
             <img class="pubmatImg" loading="lazy"decoding="async" src="img/pubmat/pubmat9.webp" /> 
             <img class="pubmatImg" loading="lazy"decoding="async" src="img/pubmat/ICT.webp" /> 
             <img class="pubmatImg" loading="lazy"decoding="async" src="img/pubmat/pubmat16.webp" /> 
-            <img class="pubmatImg" loading="lazy"decoding="async" src="img/pubmat/pubmat18.webp" />
+            <img class="pubmatImg" loading="lazy"decoding="async" src="img/pubmat/pubmat_41.jpg" />
             <img class="pubmatImg" loading="lazy"decoding="async" src="img/pubmat/pubmat32.webp" /> 
             <img class="pubmatImg" loading="lazy"decoding="async" src="img/pubmat/pubmat7.webp" /> 
             <img class="pubmatImg" loading="lazy"decoding="async" src="img/pubmat/pubmat33.webp" /> 
@@ -127,6 +127,11 @@ function handleButtonClick(buttonClass, imageClass, load) {
             <img class="pubmatImg" loading="lazy"decoding="async" src="img/pubmat/pubmat21.webp" /> 
             <img class="pubmatImg" loading="lazy"decoding="async" src="img/pubmat/pubmat22.webp" /> 
             <img class="pubmatImg" loading="lazy"decoding="async" src="img/pubmat/pubmat12.webp" />
+            <img class="pubmatImg" loading="lazy"decoding="async" src="img/pubmat/octa/vs_.jpg" />
+            <img class="pubmatImg" loading="lazy"decoding="async" src="img/pubmat/octa/02.jpg" />
+            <img class="pubmatImg" loading="lazy"decoding="async" src="img/pubmat/octa/v1.jpg" />
+            <img class="pubmatImg" loading="lazy"decoding="async" src="img/pubmat/octa/01.png" />
+            <img class="pubmatImg" loading="lazy"decoding="async" src="img/pubmat/octa/03.jpe" />
             
         `;
     }else if(load == 4){
@@ -176,11 +181,17 @@ function handleButtonClick(buttonClass, imageClass, load) {
             <img class="projectImg" loading="lazy"decoding="async" src="img/project/magazine/magazine13.webp" />
             
             <p class="projectImg">Layout </p>
+            <img class="projectImg" loading="lazy"decoding="async" src="img/pubmat/octa/char_des1.jpg" />
+            <img class="projectImg" loading="lazy"decoding="async" src="img/pubmat/octa/acafs.jpg" />
+            <img class="projectImg" loading="lazy"decoding="async" src="img/pubmat/octa/finance.jpg" />
+            <img class="projectImg" loading="lazy"decoding="async" src="img/pubmat/octa/media.jpg" />
+            <img class="projectImg" loading="lazy"decoding="async" src="img/pubmat/octa/non-acads.jpg" />
             <img class="projectImg" loading="lazy"decoding="async" src="img/digiArt/digi18.webp" />
             <img class="projectImg" loading="lazy"decoding="async" src="img/project/other/Untitled95_20231001111413.webp" />
             <img class="projectImg" loading="lazy"decoding="async" src="img/project/other/Untitled260.webp" />
             <img class="projectImg" loading="lazy"decoding="async" src="img/digiArt/digi19.webp" />
             <img class="projectImg" loading="lazy"decoding="async" src="img/project/other/Jer_01.png" />
+            <img class="projectImg" loading="lazy"decoding="async" src="img/pubmat/octa/id_lace.jpg" />
             
             <p class="projectImg">Figma Design</p>
             <img class="projectImg" loading="lazy"decoding="async" src="img/project/web/portfolio_1.jpg" />
